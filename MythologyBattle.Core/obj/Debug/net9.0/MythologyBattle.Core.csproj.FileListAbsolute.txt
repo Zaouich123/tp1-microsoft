@@ -1,0 +1,11 @@
+E:\tp1-microsoft\MythologyBattle.Core\bin\Debug\net9.0\MythologyBattle.Core.deps.json
+E:\tp1-microsoft\MythologyBattle.Core\bin\Debug\net9.0\MythologyBattle.Core.dll
+E:\tp1-microsoft\MythologyBattle.Core\bin\Debug\net9.0\MythologyBattle.Core.pdb
+E:\tp1-microsoft\MythologyBattle.Core\obj\Debug\net9.0\MythologyBattle.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\tp1-microsoft\MythologyBattle.Core\obj\Debug\net9.0\MythologyBattle.Core.AssemblyInfoInputs.cache
+E:\tp1-microsoft\MythologyBattle.Core\obj\Debug\net9.0\MythologyBattle.Core.AssemblyInfo.cs
+E:\tp1-microsoft\MythologyBattle.Core\obj\Debug\net9.0\MythologyBattle.Core.csproj.CoreCompileInputs.cache
+E:\tp1-microsoft\MythologyBattle.Core\obj\Debug\net9.0\MythologyBattle.Core.dll
+E:\tp1-microsoft\MythologyBattle.Core\obj\Debug\net9.0\refint\MythologyBattle.Core.dll
+E:\tp1-microsoft\MythologyBattle.Core\obj\Debug\net9.0\MythologyBattle.Core.pdb
+E:\tp1-microsoft\MythologyBattle.Core\obj\Debug\net9.0\ref\MythologyBattle.Core.dll

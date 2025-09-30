@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-MythologyBattle.Worker-4ceb9e18-0458-4c19-8408-b5be672b63f7</UserSecretsId>
+    <RootNamespace>MythologyBattle.Worker</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MythologyBattle.Core\MythologyBattle.Core.csproj" />
+  </ItemGroup>
+
+</Project>
